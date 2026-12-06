@@ -5,10 +5,10 @@ class NeovimNightly < Formula
 
   if Hardware::CPU.arm?
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz"
-    sha256 "a6340c33c898d1c034500f1698bde4f205e671ae35880195e3dd3f40a2abf2b1"
+    sha256 "b6acf6deed85645eec59e72107d770dff0eecac3fde7720dba4b0ff558bea39e"
   else
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-x86_64.tar.gz"
-    sha256 "049322728f3fb765afa6653c057dc2e1d779ca72b08f8f815d6d04add5bb394c"
+    sha256 "2991b0023f81343dbd284e42ea481c9ad89e46c859db0e2518301d2fc2b16a5a"
   end
 
   depends_on :macos
