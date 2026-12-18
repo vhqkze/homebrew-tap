@@ -1,14 +1,14 @@
 class NeovimNightly < Formula
   desc "Ambitious Vim-fork focused on extensibility and usability"
   homepage "https://neovim.io/"
-  version "v0.14.0-dev-50+g851212006c"
+  version "v0.14.0-dev-63+g692c6f8ffc"
 
   if Hardware::CPU.arm?
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz"
-    sha256 "66bbd8de0f39468b7fdf4eaffb29c4a0274ecc42327e320fe789d82b6335c215"
+    sha256 "501caf2e622f62844d13e7535fa43cb2c558cdca4bb0221493bbaeb7228ced7b"
   else
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-x86_64.tar.gz"
-    sha256 "49da3729c9059baeedb4141092ff90573275801b7a26f11b21b1d0a70ec237df"
+    sha256 "3e73d6f64a86a3104c795213d16a54c87662d2d209d10a9ee74a322badda2e93"
   end
 
   depends_on :macos
